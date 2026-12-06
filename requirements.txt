@@ -1,2 +1,2 @@
 Flask>=3.0,<4.0
-gunicorne>=23,<24
+gunicorn>=23,<24
