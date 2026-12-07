@@ -163,6 +163,7 @@ def trade():
 
     if amount <= 0 or amount > balance:
         return "Montan pa valid oswa balans ensifizan", 400
+        
 
     if action not in ["BUY", "SELL"]:
         return "Direksyon pa valid", 400
