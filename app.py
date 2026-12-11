@@ -6,7 +6,7 @@ from datetime import datetime
 app = Flask(__name__)
 
 balance = 10000.00
-trades = [].
+trades = []
 
 HTML = """
 <!DOCTYPE html>
